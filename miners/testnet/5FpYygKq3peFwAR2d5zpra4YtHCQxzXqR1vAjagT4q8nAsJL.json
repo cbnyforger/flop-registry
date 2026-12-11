@@ -1,0 +1,8 @@
+{
+  "account": "5FpYygKq3peFwAR2d5zpra4YtHCQxzXqR1vAjagT4q8nAsJL",
+  "endpoint": "https://flop-miner.ljuns-dev.workers.dev",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3409"
+  ]
+}

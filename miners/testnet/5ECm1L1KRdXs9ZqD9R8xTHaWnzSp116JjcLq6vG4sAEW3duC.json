@@ -1,0 +1,8 @@
+{
+  "account": "5ECm1L1KRdXs9ZqD9R8xTHaWnzSp116JjcLq6vG4sAEW3duC",
+  "endpoint": "https://jpflop01.jiuzhi.ltd",
+  "source": "scan",
+  "references": [
+    "https://github.com/Firstset/flop-registry/pull/23"
+  ]
+}

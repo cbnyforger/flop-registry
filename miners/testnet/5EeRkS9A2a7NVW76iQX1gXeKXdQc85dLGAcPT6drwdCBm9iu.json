@@ -1,0 +1,8 @@
+{
+  "account": "5EeRkS9A2a7NVW76iQX1gXeKXdQc85dLGAcPT6drwdCBm9iu",
+  "endpoint": "https://miner.flockminer.xyz:8443",
+  "source": "scan",
+  "references": [
+    "https://miner.flockminer.xyz"
+  ]
+}

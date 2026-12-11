@@ -1,0 +1,8 @@
+{
+  "account": "5HnMMAT8W8ggMExV7ZquWBFijQATwaFK6nCSyF8QM4VMNHPt",
+  "endpoint": "https://miner.frenfarm5080.party",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3433"
+  ]
+}
